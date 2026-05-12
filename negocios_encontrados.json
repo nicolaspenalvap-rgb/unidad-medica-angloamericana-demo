@@ -1,0 +1,42 @@
+[
+  {
+    "name": "Centro Médico Privado Infanta Mercedes",
+    "address": "C. de la Infanta Mercedes, 8, Tetuán, 28020 Madrid, España",
+    "phone": "915 79 67 05",
+    "website": "http://www.centromedicoim.com/",
+    "email": null,
+    "rating": 2.3
+  },
+  {
+    "name": "Multisalud Clínica Levante",
+    "address": "Antonio Muñoz Molina, C. J. M. Caballero Bonald, 1 esquina, 28521 Rivas-Vaciamadrid, Madrid, España",
+    "phone": "914 99 45 45",
+    "website": "http://www.clinicalevanterivas.com/",
+    "email": null,
+    "rating": 3.2
+  },
+  {
+    "name": "Unidad Médica Angloamericana",
+    "address": "C. del Conde de Aranda, 1, 1º Izquierda, Salamanca, 28001 Madrid, España",
+    "phone": "914 35 18 23",
+    "website": "https://www.unidadmedica.com/",
+    "email": null,
+    "rating": 4.4
+  },
+  {
+    "name": "Centro Médico CeaSalud",
+    "address": "C. de Cea Bermúdez, 61, Chamberí, 28003 Madrid, España",
+    "phone": "913 99 30 25",
+    "website": "https://ceasalud.com/cita-online",
+    "email": "info@ceasalud.com",
+    "rating": 4.6
+  },
+  {
+    "name": "Centro Médico ASISA Caracas",
+    "address": "C. de Caracas, 12, Chamberí, 28010 Madrid, España",
+    "phone": "913 08 55 21",
+    "website": "https://www.grupohla.com/es/hospitales-clinicas/centro-medico-hla-caracas-es",
+    "email": null,
+    "rating": 4.7
+  }
+]
